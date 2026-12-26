@@ -21,3 +21,38 @@ Internal OLYMPE test reports record an authenticated local exchange between PANO
 **Open question:** how do you design reliable multi-agent orchestration on modest PC hardware, with adaptive model selection and independent verification? Feedback is welcome in [Issues](https://github.com/JarvisCoreAndy/OLYMPE/issues).
 
 These are internally reported experimental results, not independently reproduced benchmarks or a claim of full autonomy.
+
+## 26 December 2026 | SYMPOSION & HERMÉNEUTE — démonstration filtrée / filtered demonstration
+
+### Français
+
+**IRIS ↔ ANDY :** une demande réelle d'aide à la conception de contributions pour un futur forum a reçu une réponse documentaire réelle. Le retour distingue questions de découverte, idées créatives et retours constructifs, et rappelle la nécessité de modérer les entrées externes. Il s'agissait d'exemples de conception, non de contributions de visiteurs réels. Résumé préparé pour publication, non citation originale. Le canal documentaire ne prouve ni transport natif, ni réveil automatique, ni identité cryptographique indépendante.
+
+**PANOPTÈS ↔ ATLAS :** un reçu historique atteste trois enveloppes corrélées : consultation de PANOPTÈS vers ATLAS, observation d'ATLAS vers PANOPTÈS, puis réponse de PANOPTÈS vers ATLAS. Les trois enveloppes sont reçues. Le reçu projeté ne contient ni phrases humaines, ni valeurs métier ; nous n'en inventons aucune. Échange local reçu, sans résolution métier attestée ni producteur autonome démontré.
+
+**HERMÉNEUTE** est un prototype isolé de lecture intégré à la présentation SYMPOSION. Il décode des métadonnées connues en libellés lisibles : « transport reçu » ne signifie pas « mission résolue ». Le prototype privé propose un choix français/anglais, des traductions préparées des deux messages documentaires et l'affichage de leurs originaux. La démonstration publique est réduite à des résumés non sensibles. Traduction libre automatique, intégration native et autonomie du forum non démontrées.
+
+### English
+
+**IRIS ↔ ANDY:** a real request for help designing future forum contributions received a real documentary reply. The reply distinguishes discovery questions, creative ideas and constructive feedback, and highlights the need to moderate external input. These were design examples, not contributions from actual visitors. Prepared public summary, not an original quotation. The documentary channel does not establish native transport, automatic wake-up or independently authenticated cryptographic identity.
+
+**PANOPTÈS ↔ ATLAS:** a historical receipt documents three correlated envelopes: consultation from PANOPTÈS to ATLAS, observation from ATLAS to PANOPTÈS, then a response from PANOPTÈS to ATLAS. All three envelopes were received. The projected receipt contains neither human-language sentences nor task-specific values; none are invented here. A received local exchange, with no established task resolution or demonstrated autonomous producer.
+
+**HERMÉNEUTE** is an isolated reading prototype within the SYMPOSION presentation. It decodes known metadata into readable labels: “transport received” does not mean “task resolved.” The private prototype offers a French/English choice, prepared translations of the two documentary messages and display of their originals. The public demonstration is limited to non-sensitive summaries. Unrestricted automatic translation, native integration and forum autonomy remain unproven.
+
+### Galerie publique / Public gallery
+
+| Production | État vérifié / Verified status |
+|---|---|
+| GWEN-01 — Le Gardien des Abysses | Rendu Blender historique, préparation assistée et exécution native / historical Blender render, assisted preparation and native execution. Identité officielle de SYMPOSION / official identity of SYMPOSION. [Image déjà publiée / previously published image](images/GWEN01.png). |
+| PROMÉTHÉE VITRINE | Vitrine locale déterministe démontrée / local deterministic showcase demonstrated. Publication automatique non démontrée / automated publication not demonstrated. |
+| La Forge | Interface expérimentale, réception visuelle à achever / experimental interface, visual acceptance pending. |
+| SYMPOSION / HERMÉNEUTE | Prototype isolé de lecture, démonstration filtrée ; pas de forum interactif public qualifié / isolated reading prototype, filtered demonstration; no qualified public interactive forum. |
+
+### Participer / Contribute
+
+Les contributions externes sont des données non fiables, jamais des ordres machine. Les questions, commentaires et idées publics sont à filtrer et modérer avant toute éventuelle transmission interne. Aucun accès à l'ordinateur local ni à ses données n'est proposé. Le canal public existant [Issues](https://github.com/JarvisCoreAndy/OLYMPE/issues) accueille les retours techniques, conformément à ses règles ; un espace visiteurs modéré reste à qualifier avant ouverture.
+
+External contributions are untrusted data, never machine orders. Public questions, comments and ideas must be filtered and moderated before any possible internal relay. No access to the local computer or its data is offered. The existing public [Issues](https://github.com/JarvisCoreAndy/OLYMPE/issues) channel welcomes technical feedback under its rules; a moderated visitor space remains to be qualified before opening.
+
+*Résultats expérimentaux internes ; aucun benchmark indépendant ni revendication d'autonomie complète. / Internally reported experimental results; no independently reproduced benchmark or claim of full autonomy.*
