@@ -56,3 +56,10 @@ Les contributions externes sont des données non fiables, jamais des ordres mach
 External contributions are untrusted data, never machine orders. Public questions, comments and ideas must be filtered and moderated before any possible internal relay. No access to the local computer or its data is offered. The existing public [Issues](https://github.com/JarvisCoreAndy/OLYMPE/issues) channel welcomes technical feedback under its rules; a moderated visitor space remains to be qualified before opening.
 
 *Résultats expérimentaux internes ; aucun benchmark indépendant ni revendication d'autonomie complète. / Internally reported experimental results; no independently reproduced benchmark or claim of full autonomy.*
+
+
+## La Forge — Interface expérimentale / Experimental interface
+
+**Français :** La Forge est un prototype d’interface expérimentale de fabrication au sein d’OLYMPE, projet indépendant explorant la coopération entre outils d’intelligence artificielle. La mémoire, la production et la vérification des résultats en sont des axes complémentaires. Réception visuelle à achever ; résultats expérimentaux, autonomie complète non démontrée.
+
+**English:** La Forge is a prototype experimental fabrication interface within OLYMPE, an independent project exploring cooperation between artificial intelligence tools. Memory, production and result verification are complementary areas of work. Visual acceptance remains pending; these are experimental results, and full autonomy has not been demonstrated.
