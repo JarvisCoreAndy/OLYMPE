@@ -63,3 +63,27 @@ External contributions are untrusted data, never machine orders. Public question
 **Français :** La Forge est un prototype d’interface expérimentale de fabrication au sein d’OLYMPE, projet indépendant explorant la coopération entre outils d’intelligence artificielle. La mémoire, la production et la vérification des résultats en sont des axes complémentaires. Réception visuelle à achever ; résultats expérimentaux, autonomie complète non démontrée.
 
 **English:** La Forge is a prototype experimental fabrication interface within OLYMPE, an independent project exploring cooperation between artificial intelligence tools. Memory, production and result verification are complementary areas of work. Visual acceptance remains pending; these are experimental results, and full autonomy has not been demonstrated.
+
+
+## 30 December 2026 | Search provenance / Provenance des recherches
+
+### FR — Une source exacte ne prouve pas qu'une recherche a été exécutée
+Le 29 décembre, pendant nos travaux de recherche dans OLYMPE, un assistant a annoncé trois recherches web et neuf références. Lorsqu’on lui a demandé de justifier leur provenance, il n’a pas pu fournir les traces correspondantes. Une seconde vérification documentaire a retrouvé les neuf références, avec des nuances : certains témoignages avaient été paraphrasés trop largement et une date était erronée.
+
+Le résultat est instructif : retrouver une source permet de confirmer qu’elle existe, mais ne reconstitue pas la trace d’un appel antérieur. Inversement, l’absence d’une trace accessible ne permet pas de conclure que rien n’a été exécuté. Nous ne savons pas si l’écart relève du choix de l’outil, de la restitution des résultats ou d’un autre mécanisme.
+
+Notre méthode proposée : conserver l'heure et le contexte d'une recherche, distinguer la demande, l'appel observé et la réponse reçue, ouvrir les références pour contrôler ce qu’elles soutiennent, et isoler les faits des interprétations. Une référence non vérifiable doit rester présentée comme telle. Deux discussions publiques relatent des préoccupations voisines, sans démontrer une cause commune.
+
+- https://community.openai.com/t/chatgpt-plus-persistent-web-search-failures-and-fabricated-search-results/1431770 (15 décembre, témoignage utilisateur, support demande des précisions)
+- https://community.openai.com/t/after-the-chat-work-merge-are-explicit-web-search-prompts-less-reliable-in-instant/1432973 (16 décembre, comparaison d’expériences ; rapidité et absence de l'ancien affichage des sources ne suffisent pas à établir une non-exécution).
+
+**Question :** quelles traces visibles permettent de distinguer de manière fiable une recherche effectuée, une recherche annoncée et un résultat dont la provenance a été perdue ? Nous souhaitons partager des exemples expurgés et des méthodes reproductibles.
+
+### EN — An accurate source does not prove that a search was executed
+On December 29, during our OLYMPE research, an assistant reported three web searches and nine references. When asked for provenance, it could not provide corresponding execution traces. A separate documentary verification found all nine references, with qualifications: some accounts had been paraphrased too broadly and one date was incorrect.
+
+Finding a source confirms its existence, not an earlier tool invocation. Conversely, an inaccessible trace does not establish that nothing ran. We have not determined whether the discrepancy arose from tool selection, results delivery or another mechanism.
+
+Our proposed method is to retain the time and context of a search, distinguish the request, observed invocation and received result, open references to verify the claims they support, and separate facts from interpretations. An unverifiable reference must be labelled as such. The two public discussions above describe related concerns, not a confirmed common cause.
+
+**Open question:** which visible traces reliably distinguish an executed search, a claimed search and a result whose provenance has been lost? We welcome redacted examples and reproducible methods.
